@@ -1,0 +1,9 @@
+{
+  "revenue": 33869511.83,
+  "aov": 3683.871201870785,
+  "repeat_buyer_rate": 0.8417358008934269,
+  "on_time_rate": 0.8540316045380876,
+  "raw_rows": 10525,
+  "clean_rows": 10500,
+  "validation": "passed"
+}

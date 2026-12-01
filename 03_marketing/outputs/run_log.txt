@@ -1,0 +1,7 @@
+{
+  "Spend": "INR 1,308,150",
+  "Conversions": "11,155",
+  "Blended CPA": "INR 117",
+  "Blended ROAS": "10.03x"
+}
+Report and charts created. SQL reconciliations passed.

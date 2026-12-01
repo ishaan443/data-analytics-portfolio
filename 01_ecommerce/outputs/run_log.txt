@@ -1,0 +1,8 @@
+Rows: 10,525 raw → 10,500 unique; removed 25 exact duplicates.
+{
+  "Net revenue": "INR 33,869,512",
+  "Delivered orders": "9,194",
+  "Repeat buyer rate": "84.2%",
+  "On-time shipments": "85.4%"
+}
+Report and charts created. SQL reconciliations passed.

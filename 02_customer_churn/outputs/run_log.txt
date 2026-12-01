@@ -1,0 +1,8 @@
+Validated 9,245 customer-months; 1,600 unique customers.
+{
+  "Customer-months": "9,245",
+  "Weighted monthly churn": "8.8%",
+  "Low-engagement churn": "17.7%",
+  "Engaged churn": "8.0%"
+}
+Report and charts created. SQL reconciliations passed.
